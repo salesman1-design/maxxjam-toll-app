@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MaxxJam Highway Toll Calculator</title>
+
+    <meta name="name" content="Sanjay Arnett">
+    <meta name="content" content="24010970">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+
+<div class="container">
+    <h1>MaxxJam Highway</h1>
+    <h3>Daily Toll Earnings Calculator</h3>
+
+    <div class="rates">
+        <h3>Toll Rates Per Vehicle Class</h3>
+        <p>Class 1 (Motorcars, SUVs): $200 per trip</p>
+        <p>Class 2 (Light trucks, minibuses): $350 per trip</p>
+        <p>Class 3 (Heavy trucks, buses): $600 per trip</p>
+    </div>
+
+    <form>
+        <p>
+            Total Class 1 Trips:
+            <input type="number" id="class1" min="0">
+        </p>
+
+        <p>
+            Total Class 2 Trips:
+            <input type="number" id="class2" min="0">
+        </p>
+
+        <p>
+            Total Class 3 Trips:
+            <input type="number" id="class3" min="0">
+        </p>
+
+        <input type="button" value="Calculate" onclick="calculateToll()">
+        <input type="button" value="Clear Fields" onclick="clearFields()">
+    </form>
+
+    <p id="errorMessage"></p>
+
+    <div id="results">
+        <h3>Daily Earnings Report</h3>
+        <p id="resultClass1"></p>
+        <p id="resultClass2"></p>
+        <p id="resultClass3"></p>
+        <p id="grossTotal"></p>
+        <p id="taxAmount"></p>
+        <p id="netRevenue"></p>
+    </div>
+</div>
+
+</body>
+</html>
